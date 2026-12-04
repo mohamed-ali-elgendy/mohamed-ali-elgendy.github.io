@@ -1,0 +1,171 @@
+{
+  "site": {
+    "url": "https://mohamed-ali-elgendy.github.io",
+    "name": "Mohamed Ali Elgendy",
+    "title": "Data Analyst | Business Intelligence",
+    "tagline": "I turn raw, messy data into clean models, clear dashboards and decisions people act on.",
+    "intro": "Data Analyst and Artificial Intelligence student (B.Sc. expected 2027) working with SQL, Python and Power BI. I build ETL pipelines, data models and dashboards, and I care most about the question behind the chart: what should the business do next?",
+    "interests": ["Business intelligence & executive reporting", "Data cleaning & ETL pipelines", "Data modeling for analytics", "Sales & customer analytics"],
+    "email": "abo657920@gmail.com",
+    "location": "Cairo, Egypt",
+    "linkedin": "https://www.linkedin.com/in/mohamed-ali-elgendy/",
+    "github": "https://github.com/mohamed-ali-elgendy",
+    "cv": "assets/cv/Mohamed_Ali_Elgendy_CV.pdf",
+    "stats": [
+      {"value": "10,000+", "label": "governmental records processed"},
+      {"value": "40%", "label": "fewer manual data-entry errors"},
+      {"value": "4", "label": "end-to-end case studies"},
+      {"value": "6", "label": "certifications & training programs"}
+    ]
+  },
+  "about": {
+    "summary": [
+      "I work across the full analytics workflow: collecting data from scattered sources, cleaning and standardising it, loading it into a database or data model, and presenting it in dashboards that decision makers can read in seconds.",
+      "In the Digital Kafr El-Sheikh Initiative I process and validate 10,000+ governmental records and build Python/SQL workflows that cut manual data-entry errors by 40%. During my sales data analysis internship I built an RFM segmentation of 7 months of sales that the company adopted to decide where to place refrigerators."
+    ],
+    "education": {"degree": "Bachelor of Artificial Intelligence", "school": "Kafr El-Sheikh University, Egypt", "date": "Expected 2027"},
+    "background": "My AI degree gives me a strong base in statistics, Python and machine learning; my training at ITI, NTI, EraaSoft and DEPI focused on data analytics and business intelligence with Power BI, SQL and Excel.",
+    "career": "Junior Data Analyst and Business Intelligence roles where I can own data from source to dashboard, with a growing interest in data engineering."
+  },
+  "skills": [
+    {"group": "Data Analysis", "items": ["Exploratory analysis", "Statistical analysis", "RFM segmentation", "Time-series analysis", "KPI design"]},
+    {"group": "Business Intelligence", "items": ["Power BI", "DAX", "Power Query", "Time intelligence", "Report navigation & UX"]},
+    {"group": "Data Visualization", "items": ["Power BI dashboards", "Matplotlib", "Seaborn", "Tableau", "Excel charts"]},
+    {"group": "Databases", "items": ["SQL Server (T-SQL)", "MySQL", "ERD design", "Triggers & change logs"]},
+    {"group": "Programming", "items": ["Python", "pandas", "NumPy", "scikit-learn", "SQLAlchemy"]},
+    {"group": "Data Cleaning & ETL", "items": ["Power Query transformations", "Python ETL scripts", "Data validation", "Arabic text standardisation", "Data modeling (star schema)"]},
+    {"group": "Tools & Technologies", "items": ["Excel", "Git & GitHub", "Jupyter Notebook", "VS Code", "MySQL Workbench", "Power Automate"]}
+  ],
+  "experience": [
+    {"role": "Data Analysis & Database Team Member", "org": "Digital Kafr El-Sheikh Initiative", "date": "02/2026 – Present", "points": [
+      "Process and manage 10,000+ governmental records for digital transformation projects.",
+      "Built automated validation workflows in Python and SQL that reduced manual data-entry errors by 40%.",
+      "Lead data migration and database management tasks, improving data accessibility and reporting.",
+      "Designed 39 MySQL change-log triggers enabling incremental MySQL-to-SQL Server sync for the Khotwa platform."]},
+    {"role": "Sales Data Analysis Intern", "org": "Corona", "date": "08/2026 – 09/2026", "points": [
+      "Analysed 7 months of sales across all points of sale by product, region and outlet.",
+      "Built an RFM segmentation to prioritise refrigerator placement; the company adopted the recommendation."]},
+    {"role": "Machine Learning Trainee", "org": "Faculty of Artificial Intelligence, Kafr El-Sheikh University", "date": "07/2024 – 08/2024", "points": [
+      "Implemented supervised and unsupervised models with preprocessing, feature engineering and tuning."]}
+  ],
+  "certifications": [
+    {"name": "Data Analytics & Business Intelligence", "org": "Information Technology Institute (ITI)", "detail": "144 hours", "date": "07/2026 – 08/2026"},
+    {"name": "Advanced Data Analytics", "org": "National Telecommunication Institute (NTI)", "detail": "120 hours", "date": "07/2026 – 08/2026"},
+    {"name": "Data Analysis Diploma", "org": "EraaSoft", "detail": "120 hours", "date": "12/2025 – 05/2026"},
+    {"name": "Data Analysis Track", "org": "Digital Egypt Pioneers Initiative (DEPI), MCIT", "detail": "", "date": "06/2025 – 12/2025"},
+    {"name": "Machine Learning Intensive Training", "org": "Faculty of Artificial Intelligence", "detail": "60 hours", "date": "08/2025 – 09/2025"},
+    {"name": "NVIDIA LLM Training", "org": "ITI", "detail": "35 hours", "date": "02/2026"}
+  ],
+  "award": {"name": "Certificate of Recognition", "org": "DEPI, Ministry of Communications and IT", "detail": "One of the top-performing students in the governorate.", "date": "08/2025"},
+  "projects": [
+    {
+      "slug": "kafr-el-sheikh-governorate",
+      "title": "Kafr El-Sheikh Governorate Data Portal",
+      "short": "ETL pipeline and 8-page Power BI dashboard that unify public-service data for a whole governorate.",
+      "category": "ETL · Business Intelligence",
+      "cover": "gov-home_overview.webp",
+      "tools": ["Python", "pandas", "SQLAlchemy", "MySQL", "Power Query", "Power BI", "Excel"],
+      "repo": "https://github.com/mohamed-ali-elgendy/kafr-el-sheikh-governorate-dashboard",
+      "note": "Team project within the governorate's AI & data initiative. Raw data contains personal information and is not published.",
+      "highlights": [{"value": "8", "label": "report pages"}, {"value": "14", "label": "districts compared"}, {"value": "~4M", "label": "residents covered"}],
+      "problem": "Governorate data lived in dozens of separate spreadsheets kept by different directorates, each with its own layout and spelling of district names. Answering \"how many schools are there per district?\" meant opening several files by hand.",
+      "objectives": ["Organise directorate data into structured databases instead of disconnected spreadsheets.", "Turn raw records into clear indicators that non-technical officials can read at a glance.", "Compare districts side by side to spot gaps in services and infrastructure."],
+      "dataset": "Excel workbooks from governorate directorates (education, health, supply, transport, utilities, mosques, churches, mail, population) plus CSV / Excel copies of district-level records such as bus stations, tuk-tuks, literacy 2024, youth centres, markets and landfills.",
+      "etl": [
+        {"step": "Extract", "text": "Directorate Excel workbooks and CSV exports."},
+        {"step": "Transform (Python)", "text": "pandas reads every sheet, skips empty sheets and cleans column names."},
+        {"step": "Transform (Power Query)", "text": "Set data types, replace inconsistent district/village spellings, trim text, filter invalid rows; missing values kept as null."},
+        {"step": "Load", "text": "pandas + SQLAlchemy load sheets into MySQL databases; cleaned tables imported into the Power BI model."},
+        {"step": "Visualize", "text": "8-page Power BI report with KPI cards and district rankings."}
+      ],
+      "etl_image": "gov-etl.webp",
+      "modeling": "A shared District (Markaz) table linked one-to-many to sector tables (population, hospitals, bus stations, power and water stations, fire stations, wireless devices, poultry farms and more), so every visual can be sliced by district. Schemas documented as ERDs in MySQL Workbench.",
+      "kpis": ["~4M population · 3,683 km² · 14 districts · 228 villages", "~1K bakeries · ~2K ration grocers · 85 supply offices", "~4K public schools · 618 Al-Azhar institutes", "48 hospitals · 292 health units · 79 ambulances", "~6K taxis · 225 bus routes · ~17K licensed tuk-tuks"],
+      "insights": ["Services concentrate in a few districts: Kafr El-Sheikh city, Desouk and Sidi Salem lead most rankings, while Baltim and Fuwwah have the fewest schools and kindergartens.", "Private hospitals outnumber public ones in most districts, so access to free public care depends on where residents live.", "Licensed tuk-tuks (~17K) far exceed taxis (~6K), showing the weight of informal transport in daily mobility."],
+      "gallery": [["gov-home_overview.webp", "Home: governorate at a glance"], ["gov-food_supply.webp", "Food supply"], ["gov-education_schools.webp", "Education: schools by district"], ["gov-education_institutes_literacy.webp", "Education: institutes and literacy"], ["gov-health.webp", "Health"], ["gov-transportation.webp", "Transportation"]]
+    },
+    {
+      "slug": "rfm-refrigerator-placement",
+      "title": "RFM Segmentation for Refrigerator Placement",
+      "short": "Customer segmentation that decided which outlets get a company refrigerator. Adopted by the company.",
+      "category": "Customer Analytics · Python",
+      "cover": "rfm-segments.webp",
+      "tools": ["Excel", "Power Query", "Pivot tables", "Python", "pandas", "Matplotlib"],
+      "repo": "https://github.com/mohamed-ali-elgendy/rfm-customer-segmentation",
+      "note": "Built during my Sales Data Analysis internship. The real data is confidential; the repository reproduces the method on synthetic data with the same structure.",
+      "highlights": [{"value": "7", "label": "months of sales analysed"}, {"value": "5", "label": "customer segments"}, {"value": "Adopted", "label": "by the company"}],
+      "problem": "Refrigerators are expensive to place and maintain. The sales team needed a fair, data-driven way to decide which points of sale will sell enough to justify one.",
+      "objectives": ["Rank every point of sale by recent activity, purchase frequency and value.", "Group outlets into clear segments with a placement recommendation for each.", "Give the sales team a repeatable method instead of case-by-case judgement."],
+      "dataset": "7 months of order lines across all of the company's points of sale (outlet, order, date, value). Public version: synthetic data generated with the same structure.",
+      "etl": [
+        {"step": "Extract", "text": "Order-level sales data for all points of sale."},
+        {"step": "Transform", "text": "Aggregate order lines to one row per outlet: Recency (days since last order), Frequency (distinct orders), Monetary (total value)."},
+        {"step": "Score", "text": "Score each dimension 1–5 using the 20/40/60/80th percentiles."},
+        {"step": "Segment", "text": "Total score 3–15 mapped to Champions, Loyal, At Risk, Needs Attention and Lost."}
+      ],
+      "etl_image": null,
+      "modeling": "One analytical table per outlet with R, F and M values, their 1–5 scores, total score and segment. Original model built in Excel with Power Query and pivot tables; reproduced in Python.",
+      "kpis": ["Recency (days since last order)", "Frequency (distinct orders)", "Monetary (total sales value)", "% of outlets and % of revenue per segment"],
+      "insights": ["On the synthetic data, Champions and Loyal outlets are under half of all points of sale but bring most of the revenue (68.9% + 19.3%).", "At Risk outlets are monitored before any investment, avoiding refrigerators in outlets that are fading.", "The real-data recommendation was adopted and implemented by the company."],
+      "gallery": [["rfm-segments.webp", "Share of outlets vs share of revenue by segment (synthetic data)"]]
+    },
+    {
+      "slug": "commercial-sales-intelligence",
+      "title": "Commercial Sales Intelligence Dashboard",
+      "short": "6-page sales report with a quantity/value switch, 10 synced filters, YoY and target tracking.",
+      "category": "Sales Analytics · Power BI",
+      "cover": "sales-sales_overview.webp",
+      "tools": ["Power BI", "DAX", "Power Query", "Data modeling"],
+      "repo": "https://github.com/mohamed-ali-elgendy/commercial-sales-dashboard",
+      "note": "Built on real company data: the .pbix and raw data are not published, and customer, salesman and supervisor names are blurred.",
+      "highlights": [{"value": "6", "label": "report pages"}, {"value": "10", "label": "synced filters"}, {"value": "2024–25", "label": "sales period"}],
+      "problem": "Sales management followed revenue, volume and orders in separate spreadsheets and could not easily compare 2025 with 2024 or see which regions, products and teams drive results.",
+      "objectives": ["One place to follow revenue, volume and orders.", "Compare 2025 vs 2024 month by month.", "Rank regions, branches, categories, items, customers and salesmen.", "Track target achievement and seasonality."],
+      "dataset": "Sales transactions for 2024 – mid 2025 with calendar, customer, item, brand, category, branch, region, salesman and target tables.",
+      "etl": [
+        {"step": "Extract", "text": "Sales, customer, product, salesman and target tables."},
+        {"step": "Transform", "text": "Power Query mapping tables for regions, brands and items; calendar table for time intelligence."},
+        {"step": "Model", "text": "Star schema with dimension tables around the sales fact table."},
+        {"step": "Measure", "text": "DAX base measure that switches between quantity and value, plus YoY, MTD/YTD and target measures."},
+        {"step": "Visualize", "text": "Home page with navigation and five analysis pages."}
+      ],
+      "etl_image": null,
+      "modeling": "Star schema: sales fact table with Calendar, Customer, Items, Brand, Master Brand (category), Region/Branch and Salesman dimensions, plus a disconnected option table that drives the QTY/Value switch.",
+      "kpis": ["Total Sales · Total Quantity · Total Orders", "Sales 2025 vs Sales 2024 · Growth % · YoY Growth %", "Units Sold · Average Unit Price", "Sales Last Year · Target Achievement", "Average / best / worst month"],
+      "insights": ["H1 2025 beat H1 2024 in every month from January to June; the headline −41% compares half of 2025 with all of 2024, so the month-by-month view is the fair one.", "West Delta and East Delta together bring about 45% of sales, followed by Cairo.", "The top three product categories make up about 89% of sales.", "Wholesale customers dominate sales compared with retail, modern trade and other channels."],
+      "gallery": [["sales-home.webp", "Home and navigation"], ["sales-sales_overview.webp", "Sales overview"], ["sales-sales_analysis.webp", "Sales analysis"], ["sales-product_performance.webp", "Product performance"], ["sales-customer_regional.webp", "Customer & regional analysis"], ["sales-time_intelligence.webp", "Time intelligence & trends"]]
+    },
+    {
+      "slug": "mta-ridership",
+      "title": "MTA Ridership Analytics Dashboard",
+      "short": "Recovery and performance analysis of New York's MTA across every transport mode, with forecasting.",
+      "category": "Time-Series · Power BI",
+      "cover": "mta-1_overview.webp",
+      "tools": ["Power BI", "DAX", "Power Query", "Forecasting"],
+      "repo": "https://github.com/mohamed-ali-elgendy/mta-ridership-dashboard",
+      "note": "Public dataset from the State of New York (data.ny.gov).",
+      "highlights": [{"value": "6", "label": "report pages"}, {"value": "7", "label": "transport modes"}, {"value": "2020–24", "label": "daily data"}],
+      "problem": "How far has New York's public transport recovered since 2020, which modes recover fastest, and what should planners expect next?",
+      "objectives": ["Track total ridership and the share of each mode.", "Compare year-over-year recovery per mode.", "Find seasonal and weekday patterns for capacity planning.", "Forecast future ridership."],
+      "dataset": "MTA Daily Ridership Data, March 2020 – October 2024: daily totals for subways, buses, LIRR, Metro-North, Access-A-Ride, Bridges & Tunnels and the Staten Island Railway.",
+      "etl": [
+        {"step": "Extract", "text": "Daily ridership CSV from data.ny.gov."},
+        {"step": "Transform", "text": "Power Query preparation and a date hierarchy for day / month / quarter / year analysis."},
+        {"step": "Measure", "text": "DAX for total ridership, % change, YoY % change per mode and mode share."},
+        {"step": "Visualize", "text": "Six pages: overview, forecast, subway, bus, rail and other modes."}
+      ],
+      "etl_image": null,
+      "modeling": "Single daily fact table with a date hierarchy; DAX measures calculate totals, shares and year-over-year change for each mode.",
+      "kpis": ["Total ridership (all modes)", "Ridership % change", "YoY % change per mode", "Mode share of total ridership"],
+      "insights": ["Access-A-Ride shows the strongest growth at about 33% YoY, pointing to rising accessibility demand.", "Metro-North grows about 2% faster YoY than LIRR despite lower absolute ridership.", "October is the peak month for buses, and weekday bus ridership is about twice weekend levels."],
+      "gallery": [["mta-1_overview.webp", "Overview"], ["mta-2_forecast.webp", "Forecast"], ["mta-3_subway.webp", "Subway"], ["mta-4_bus.webp", "Bus"], ["mta-5_rail.webp", "Rail: LIRR vs Metro-North"], ["mta-6_othermodes.webp", "Other modes"]]
+    }
+  ],
+  "more": [
+    {"title": "AdventureWorks Sales Dashboard", "text": "3-page Power BI report on the AdventureWorks sample database: revenue, product catalog and sales team.", "tags": ["Power BI", "DAX"], "img": "train-adventureworks_1_sales.webp", "link": "https://github.com/mohamed-ali-elgendy/power-bi-dashboards"},
+    {"title": "Northwind Traders Sales Overview", "text": "Orders, sales and freight by customer, shipper, category and country (ITI).", "tags": ["Power BI", "DAX"], "img": "train-northwind_1_salesoverview.webp", "link": "https://github.com/mohamed-ali-elgendy/power-bi-dashboards"},
+    {"title": "Telecom Outlet KPIs", "text": "Outlet, governorate and product performance built during the EraaSoft diploma.", "tags": ["Power BI"], "img": "train-orange_1_overview.webp", "link": "https://github.com/mohamed-ali-elgendy/power-bi-dashboards"},
+    {"title": "Classic Machine Learning Models", "text": "Decision Tree, KNN, Naive Bayes, SVM and K-Means on public datasets.", "tags": ["Python", "scikit-learn"], "img": null, "link": "https://github.com/mohamed-ali-elgendy/ml-classification-models"},
+    {"title": "Text Emotion to Emoji Classifier", "text": "BiLSTM model classifying 20,000 sentences into 6 emotions at 93% test accuracy.", "tags": ["Python", "TensorFlow", "NLP"], "img": null, "link": "https://github.com/mohamed-ali-elgendy/text-emotion-to-emoji"}
+  ]
+}
